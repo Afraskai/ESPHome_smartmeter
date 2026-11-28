@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.0] - 2026-11-28
+
+Verified against **ESPHome 2026.11.1** (latest version at the time of testing).
+
+### Changed
+- `Display Auto-Off` is now enabled by default after every boot (`restore_mode: ALWAYS_ON`).
+  The OLED blanks after 5 minutes; turning it on manually restarts the timer.
+
 ## [1.1.1] - 2026-10-04
 
 ### Changed
