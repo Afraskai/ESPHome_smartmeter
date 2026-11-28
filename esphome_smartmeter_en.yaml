@@ -246,7 +246,7 @@ switch:
     name: "Display Auto-Off"
     id: display_auto_off
     icon: "mdi:timer-outline"
-    restore_mode: ALWAYS_OFF
+    restore_mode: ALWAYS_ON
     optimistic: true
     turn_on_action:
       - lambda: |-
